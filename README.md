@@ -1,67 +1,19 @@
-# 🌙 CJajlk Studio
+# CJAJLK Studio
 
-🌐 Site en ligne
-https://cjajlk.github.io/cjajlkstudio/
+Portfolio indépendant de Cedric Penet : jeux web et Roblox, sites vitrines, musique, peinture et outils.
 
-Portfolio personnel présentant mes projets de création numérique.
+**Site public :** [cjajlk.github.io/cjajlk-studio/](https://cjajlk.github.io/cjajlk-studio/)
 
-Ce site rassemble différents projets liés aux jeux, aux applications et aux univers créatifs développés de manière indépendante.
+- [CJAJLK Games, portail public](https://cjajlk.github.io/cjajlkGames-V2-test/v2/)
+- [JetClash](https://cjajlk.github.io/jet-clash/)
+- [Nocturne Quest — Prologue](https://www.roblox.com/games/117362050218544/Nocturne-Quest-Prologue)
+- [CJ Web 77](https://cj-web-77-test.netlify.app/)
+- [CJAJLK Music](https://cjajlk.github.io/CJajlk-Music/)
+- [CJAJLK Art](https://cjajlk.github.io/cjajlkart/)
+- [Britannia Companion](https://cjajlk.github.io/britannia-companion/)
 
-## Aperçu du site
+La section **L’atelier** conserve les projets sans lien public vérifié, dont CJAJLK Book. Les liens privés, les prototypes non publiés et les sauvegardes des jeux ne font pas partie de cette vitrine.
 
-![Aperçu du portfolio](assets/images/portfolio-preview.png)
+## Prévisualisation et mise à jour
 
-
-
----
-
-## 🎮 Projets
-
-Ce portfolio présente :
-
-- Jeux jouables
-- Prototypes en développement
-- Applications expérimentales
-- Univers créatifs (livres et peintures)
-- Outils personnels
-
----
-
-## 🌐 Écosystème CJajlk
-
-🔹 **CJajlkGames**  
-https://cjajlk.github.io/cjajlkGames/
-
-🔹 **CJajlkBook**  
-https://cjajlk.github.io/cjajlkbook/
-
-🔹 **CJajlkArt**  
-https://cjajlk.github.io/cjajlkart/
-
----
-
-## 🧰 Technologies explorées
-
-- HTML
-- CSS
-- JavaScript
-- Python
-- Blender (3D)
-- OBS Studio
-- Expérimentation Google Play
-
----
-
-## 🚀 Objectif
-
-Développer progressivement un studio indépendant de création numérique et expérimenter différents types de projets interactifs.
-
----
-
-## 📌 Statut
-
-Projet personnel en évolution.
-
----
-
-© CJajlk Studio
+Ouvrir `index.html` dans un navigateur. Aucun build, JavaScript ou service externe n’est requis pour rendre la page. Les cartes et leurs statuts sont dans `index.html` ; le style est dans `css/style.css`. Vérifier une destination publique avant d’ajouter ou de modifier son lien.
