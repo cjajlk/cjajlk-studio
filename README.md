@@ -2,7 +2,7 @@
 
 **Studio indépendant de création et de développement de jeux vidéo, en Seine-et-Marne (France).**
 
-Portfolio de Cedric Penet : jeux web et Roblox, expériences Unity et VR, outils de création 3D, sites vitrines, musique et art.
+Portfolio de Cedric Penet : jeux web et Roblox, expériences Unity et VR, outils de création 3D, musique et art.
 
 🌐 **[Découvrir CJAJLK Studio](https://cjajlk.github.io/cjajlk-studio/)** · **[Les jeux — FR](https://cjajlk.github.io/cjajlk-studio/games.html)** · **[Games — EN](https://cjajlk.github.io/cjajlk-studio/games-en.html)**
 
@@ -36,11 +36,15 @@ Les prototypes privés sont présentés pour illustrer notre démarche, sans lie
 
 ## Autres créations
 
-- [CJ Web 77](https://cj-web-77-test.netlify.app/)
 - [CJAJLK Music](https://cjajlk.github.io/CJajlk-Music/)
 - [CJAJLK Art](https://cjajlk.github.io/cjajlkart/)
 - [Britannia Companion](https://cjajlk.github.io/britannia-companion/)
 - CJAJLK Book, présenté dans l’atelier.
+
+## Contact du studio
+
+- Contact jeux vidéo et partenariats : [cjajlk@gmail.com](mailto:cjajlk@gmail.com)
+- Communauté et soutiens volontaires : [CJAJLK Studio sur Ko-fi](https://ko-fi.com/cjajlk)
 
 ## Ce dépôt
 
